@@ -1,0 +1,66 @@
+description,category
+zomato order,Food
+swiggy lunch,Food
+pizza hut dinner,Food
+burger king meal,Food
+dominos pizza order,Food
+coffee shop bill,Food
+tea and snacks,Food
+breakfast at hotel,Food
+restaurant dinner,Food
+food delivery charges,Food
+
+uber ride,Transport
+ola cab fare,Transport
+metro ticket,Transport
+bus ticket,Transport
+train ticket booking,Transport
+auto rickshaw fare,Transport
+fuel refill,Transport
+petrol pump payment,Transport
+diesel fuel,Transport
+airport taxi,Transport
+
+amazon shopping,Shopping
+flipkart order,Shopping
+bought shoes,Shopping
+clothing store purchase,Shopping
+mall shopping,Shopping
+online shopping order,Shopping
+electronics purchase,Shopping
+mobile phone accessories,Shopping
+laptop bag purchase,Shopping
+gift item bought,Shopping
+
+movie ticket,Entertainment
+netflix subscription,Entertainment
+spotify subscription,Entertainment
+concert ticket,Entertainment
+gaming purchase,Entertainment
+cinema snacks,Entertainment
+ott platform recharge,Entertainment
+theatre show ticket,Entertainment
+music app subscription,Entertainment
+online game coins,Entertainment
+
+electricity bill,Bills
+water bill,Bills
+wifi recharge,Bills
+mobile recharge,Bills
+rent payment,Bills
+gas bill payment,Bills
+internet bill,Bills
+broadband recharge,Bills
+house maintenance bill,Bills
+credit card bill,Bills
+
+doctor consultation,Health
+medicine purchase,Health
+hospital bill,Health
+pharmacy visit,Health
+medical test,Health
+health checkup,Health
+clinic appointment,Health
+dental treatment,Health
+eye checkup,Health
+insurance medical claim,Health
