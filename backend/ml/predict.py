@@ -12,7 +12,8 @@ def get_prediction():
         if len(sys.argv) < 2:
             return "Other"
 
-        description = sys.argv[1]
+        description = " ".join(sys.argv[1:])
+
 
         # 2. Check if model file actually exists
         if not os.path.exists(model_path):
