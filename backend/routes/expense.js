@@ -7,7 +7,7 @@ const authMiddleware = require("../middleware/authMiddleware");
 
 function predictCategory(description) {
   return new Promise((resolve, reject) => {
-    const scriptPath = path.join(__dirname, "../../ml/predict.py");
+    const scriptPath = path.join(__dirname, "../ml/predict.py");
     // Sanitize: Remove characters that could break the shell command
     const sanitizedDesc = description.replace(/[^a-zA-Z0-9 ]/g, "");
 
