@@ -2,24 +2,22 @@ import os
 import sys
 import pickle
 
-# Force the script to look in its own directory for the .pkl file
+# This line finds the EXACT folder where predict.py is located
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+# This joins that folder path with the model filename
 model_path = os.path.join(BASE_DIR, "expense_model.pkl")
 
 def get_prediction():
     try:
-        # 1. Check if description was passed from Node.js
         if len(sys.argv) < 2:
             return "Other"
 
-        description = " ".join(sys.argv[1:])
+        description = sys.argv[1].strip()
 
-
-        # 2. Check if model file actually exists
+        # IMPORTANT: This checks if the file actually exists in the cloud
         if not os.path.exists(model_path):
             return "Other"
 
-        # 3. Load and predict
         with open(model_path, "rb") as f:
             model = pickle.load(f)
         
@@ -27,7 +25,6 @@ def get_prediction():
         return prediction
 
     except Exception:
-        # If any error occurs, return a default category
         return "Other"
 
 if __name__ == "__main__":
